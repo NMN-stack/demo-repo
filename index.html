@@ -1,0 +1,184 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nnamdi-Adiele Munachimso Norbert</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stick.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#">N.M.N</a>
+    <button class="hamburger" aria-label="Toggle menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#courses" onclick="closeMenu()">Courses</a></li>
+      <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">100 Level · Computer Science · Unilag</p>
+      <h1>Nnamdi-Adiele<br><em>Munachimso</em><br>Norbert</h1>
+      <p class="hero-bio">
+        A Computer Science student at the University of Lagos with a genuine love for building things — whether that's a clean line of code, a well-designed UI, or a world inside a game. Curious by nature, methodical by practice.
+      </p>
+      <a class="hero-cta" href="#contact">Get in touch →</a>
+    </div>
+
+    <div class="hero-visual">
+      <div class="photo-frame">
+        <!--
+          TO ADD YOUR PHOTO:
+          1. Save your photo in the same folder as this file
+          2. Replace everything inside .photo-placeholder with:
+             <img src="your-photo.jpg" alt="Norbert">
+        -->
+        <div class="photo-placeholder">
+          <svg class="person-icon" width="90" height="110" viewBox="0 0 90 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="45" cy="32" r="22" stroke="#d4a853" stroke-width="1.5"/>
+            <path d="M5 105C5 80 20 68 45 68C70 68 85 80 85 105" stroke="#d4a853" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span class="placeholder-label">Your photo goes here</span>
+        </div>
+        <div class="photo-tag">CS Student · Unilag</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <p class="section-label">01 — About</p>
+    <h2>A little about me</h2>
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <p>
+          I'm Nnamdi-Adiele Munachimso Norbert — a 100-level Computer Science student at the University of Lagos. My journey into tech started with curiosity and quickly turned into a full-blown obsession with how things are built.
+        </p>
+        <p>
+          I'm currently deep in the fundamentals — algorithms, data structures, physics, and mathematics — building the solid foundation every great engineer needs. Outside the lecture halls, I spend my time coding personal projects, exploring web development, and gaming (which, honestly, is what got me interested in computer science in the first place).
+        </p>
+        <p>
+          I believe in learning by doing, thinking from first principles, and never stopping at "it works" — it has to make sense too.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-box">
+          <div class="stat-num">7</div>
+          <div class="stat-label">Courses this semester</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">100L</div>
+          <div class="stat-label">Current level</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Languages known</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">∞</div>
+          <div class="stat-label">Things left to learn</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses">
+    <p class="section-label">02 — This Semester</p>
+    <h2>My course load</h2>
+    <p class="courses-intro">
+      A snapshot of what I'm studying this semester at Unilag — spanning computing, mathematics, physics, and general studies.
+    </p>
+    <div class="courses-grid reveal">
+      <div class="course-card">
+        <div class="course-code">COS 102</div>
+        <div class="course-name">Problem Solving</div>
+        <div class="course-desc">Structured approaches to computational thinking, algorithm design, and solving problems systematically using code.</div>
+      </div>
+      <div class="course-card">
+        <div class="course-code">CSC 106</div>
+        <div class="course-name">Introduction to Computer Science</div>
+        <div class="course-desc">Foundations of computing — hardware, software, operating systems, and the history of the discipline.</div>
+      </div>
+      <div class="course-card">
+        <div class="course-code">CYB 106</div>
+        <div class="course-name">Introduction to Cybersecurity</div>
+        <div class="course-desc">Core principles of information security, digital threats, and the fundamentals of protecting systems and data.</div>
+      </div>
+      <div class="course-card">
+        <div class="course-code">MTH 102</div>
+        <div class="course-name">Elementary Mathematics II (Calculus)</div>
+        <div class="course-desc">Differential and integral calculus — limits, derivatives, and integrals with applications in science and engineering.</div>
+      </div>
+      <div class="course-card">
+        <div class="course-code">PHY 102</div>
+        <div class="course-name">General Physics II — Electricity &amp; Magnetism</div>
+        <div class="course-desc">Electric fields, circuits, magnetic forces, and electromagnetic induction — the physics that powers modern technology.</div>
+      </div>
+      <div class="course-card">
+        <div class="course-code">PHY 108</div>
+        <div class="course-name">General Practical Physics II</div>
+        <div class="course-desc">Hands-on laboratory experiments reinforcing concepts in electricity and magnetism from the lecture series.</div>
+      </div>
+      <div class="course-card">
+        <div class="course-code">GST 112</div>
+        <div class="course-name">Nigerian Peoples and Culture</div>
+        <div class="course-desc">An exploration of Nigeria's diverse ethnic groups, cultural heritage, and the socio-political forces that shaped the nation.</div>
+      </div>
+      <div class="course-card">
+        <div class="course-code">CSC 104</div>
+        <div class="course-name">Introduction to Web Design and Development</div>
+        <div class="course-desc">Foundations required for building websites which includes HTML, CSS and Javascript.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <p class="section-label">03 — Skills</p>
+    <h2>What I work with</h2>
+    <div class="skills-grid reveal">
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">HTML / CSS</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Python</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">C</span></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <p class="section-label" style="justify-content:center;">04 — Contact</p>
+    <h2>Let's connect</h2>
+    <p class="contact-sub">I'm always open to conversations about tech, projects, or just a good debate about coding paradigms.</p>
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:munannamdiadiele@gmail.com">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        munannamdiadiele@gmail.com
+      </a>
+      <a class="contact-link" href="https://github.com/" target="_blank">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        GitHub
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-name">Nnamdi-Adiele Munachimso Norbert</span>
+    <span class="footer-copy">© 2026 · University of Lagos · CS</span>
+  </footer>
+
+  <script src="run.js"></script>
+
+</body>
+</html>  
